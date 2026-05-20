@@ -1,0 +1,2 @@
+local grim = {}
+return grim
